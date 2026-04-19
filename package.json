@@ -1,0 +1,27 @@
+{
+  "name": "github-discord-webhook-relay",
+  "version": "1.0.0",
+  "description": "GitHub to Discord webhook relay",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "github",
+    "discord",
+    "webhook",
+    "rate-limiter"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
